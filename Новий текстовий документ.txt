@@ -1,0 +1,1 @@
+"C:\Program Files\MongoDB\Server\8.2\bin\mongod.exe" --dbpath "C:\Program Files\MongoDB\Server\8.2\data" --replSet rs0
